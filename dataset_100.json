@@ -1,0 +1,502 @@
+[
+  {
+    "level": 1,
+    "question": "當按下 X0 且 X15 同時導通時，輸出 Y4。",
+    "answer": "LD X0\nAND X15\nOUT Y4"
+  },
+  {
+    "level": 1,
+    "question": "按下 X1 後，Y5 保持動作 (自保持電路)，按下 X12 停止。",
+    "answer": "LD X1\nOR Y5\nANI X12\nOUT Y5"
+  },
+  {
+    "level": 1,
+    "question": "按下 X3 後，Y6 保持動作 (自保持電路)，按下 X17 停止。",
+    "answer": "LD X3\nOR Y6\nANI X17\nOUT Y6"
+  },
+  {
+    "level": 1,
+    "question": "當按下 X6 時，啟動 Y2。",
+    "answer": "LD X6\nOUT Y2"
+  },
+  {
+    "level": 1,
+    "question": "請寫一個互鎖電路：Y0 和 Y10 不能同時動作，X6 啟動 Y0，X11 啟動 Y10。",
+    "answer": "LD X6\nANI Y10\nOUT Y0\nLD X11\nANI Y0\nOUT Y10"
+  },
+  {
+    "level": 1,
+    "question": "當按下 X0 時，啟動 Y5。",
+    "answer": "LD X0\nOUT Y5"
+  },
+  {
+    "level": 1,
+    "question": "當 X1 或 X14 任一導通時，啟動 Y5。",
+    "answer": "LD X1\nOR X14\nOUT Y5"
+  },
+  {
+    "level": 1,
+    "question": "按下 X6 後，Y4 保持動作 (自保持電路)，按下 X12 停止。",
+    "answer": "LD X6\nOR Y4\nANI X12\nOUT Y4"
+  },
+  {
+    "level": 1,
+    "question": "按下 X4 後，Y7 保持動作 (自保持電路)，按下 X17 停止。",
+    "answer": "LD X4\nOR Y7\nANI X17\nOUT Y7"
+  },
+  {
+    "level": 1,
+    "question": "當按下 X6 且 X14 同時導通時，輸出 Y1。",
+    "answer": "LD X6\nAND X14\nOUT Y1"
+  },
+  {
+    "level": 1,
+    "question": "請寫一個互鎖電路：Y3 和 Y17 不能同時動作，X3 啟動 Y3，X14 啟動 Y17。",
+    "answer": "LD X3\nANI Y17\nOUT Y3\nLD X14\nANI Y3\nOUT Y17"
+  },
+  {
+    "level": 1,
+    "question": "當按下 X0 且 X11 同時導通時，輸出 Y0。",
+    "answer": "LD X0\nAND X11\nOUT Y0"
+  },
+  {
+    "level": 1,
+    "question": "按下 X0 後，Y7 保持動作 (自保持電路)，按下 X12 停止。",
+    "answer": "LD X0\nOR Y7\nANI X12\nOUT Y7"
+  },
+  {
+    "level": 1,
+    "question": "按下 X6 後，Y0 保持動作 (自保持電路)，按下 X12 停止。",
+    "answer": "LD X6\nOR Y0\nANI X12\nOUT Y0"
+  },
+  {
+    "level": 1,
+    "question": "當按下 X3 時，啟動 Y2。",
+    "answer": "LD X3\nOUT Y2"
+  },
+  {
+    "level": 1,
+    "question": "按下 X7 後，Y0 保持動作 (自保持電路)，按下 X15 停止。",
+    "answer": "LD X7\nOR Y0\nANI X15\nOUT Y0"
+  },
+  {
+    "level": 1,
+    "question": "當 X7 或 X17 任一導通時，啟動 Y0。",
+    "answer": "LD X7\nOR X17\nOUT Y0"
+  },
+  {
+    "level": 1,
+    "question": "按下 X4 後，Y1 保持動作 (自保持電路)，按下 X13 停止。",
+    "answer": "LD X4\nOR Y1\nANI X13\nOUT Y1"
+  },
+  {
+    "level": 1,
+    "question": "當按下 X0 時，啟動 Y6。",
+    "answer": "LD X0\nOUT Y6"
+  },
+  {
+    "level": 1,
+    "question": "按下 X6 後，Y3 保持動作 (自保持電路)，按下 X16 停止。",
+    "answer": "LD X6\nOR Y3\nANI X16\nOUT Y3"
+  },
+  {
+    "level": 2,
+    "question": "當 X16 通電 9秒 後，切斷 Y18。",
+    "answer": "LD X16\nOUT T0 K90\nLD X16\nANI T0\nOUT Y18"
+  },
+  {
+    "level": 2,
+    "question": "設計一個計時器 T1，設定時間為 1秒。",
+    "answer": "LD X6\nOUT T1 K10"
+  },
+  {
+    "level": 2,
+    "question": "設計一個計時器 T1，設定時間為 10秒。",
+    "answer": "LD X16\nOUT T1 K100"
+  },
+  {
+    "level": 2,
+    "question": "設計一個計時器 T6，設定時間為 7秒。",
+    "answer": "LD X6\nOUT T6 K70"
+  },
+  {
+    "level": 2,
+    "question": "設計一個計時器 T3，設定時間為 7秒。",
+    "answer": "LD X11\nOUT T3 K70"
+  },
+  {
+    "level": 2,
+    "question": "當 X11 通電 7秒 後，切斷 Y17。",
+    "answer": "LD X11\nOUT T10 K70\nLD X11\nANI T10\nOUT Y17"
+  },
+  {
+    "level": 2,
+    "question": "按下 X20 後，延遲 7秒 啟動 Y12。",
+    "answer": "LD X20\nOUT T4 K70\nLD T4\nOUT Y12"
+  },
+  {
+    "level": 2,
+    "question": "製作一個 1Hz 閃爍電路，使用系統時鐘脈衝 (M8013) 讓 Y3 每 1 秒閃爍一次。",
+    "answer": "LD M8013\nAND X6\nOUT Y3"
+  },
+  {
+    "level": 2,
+    "question": "按下 X20 後，延遲 1秒 啟動 Y11。",
+    "answer": "LD X20\nOUT T7 K10\nLD T7\nOUT Y11"
+  },
+  {
+    "level": 2,
+    "question": "設計一個計時器 T1，設定時間為 2秒。",
+    "answer": "LD X11\nOUT T1 K20"
+  },
+  {
+    "level": 2,
+    "question": "按下 X18 後，延遲 4秒 啟動 Y7。",
+    "answer": "LD X18\nOUT T1 K40\nLD T1\nOUT Y7"
+  },
+  {
+    "level": 2,
+    "question": "當 X6 通電 1秒 後，切斷 Y0。",
+    "answer": "LD X6\nOUT T1 K10\nLD X6\nANI T1\nOUT Y0"
+  },
+  {
+    "level": 2,
+    "question": "設計一個計時器 T4，設定時間為 10秒。",
+    "answer": "LD X15\nOUT T4 K100"
+  },
+  {
+    "level": 2,
+    "question": "設計一個計時器 T4，設定時間為 2秒。",
+    "answer": "LD X11\nOUT T4 K20"
+  },
+  {
+    "level": 2,
+    "question": "按下 X3 後，延遲 5秒 啟動 Y11。",
+    "answer": "LD X3\nOUT T3 K50\nLD T3\nOUT Y11"
+  },
+  {
+    "level": 2,
+    "question": "製作一個 1Hz 閃爍電路，使用系統時鐘脈衝 (M8013) 讓 Y14 每 1 秒閃爍一次。",
+    "answer": "LD M8013\nAND X1\nOUT Y14"
+  },
+  {
+    "level": 2,
+    "question": "設計一個計時器 T1，設定時間為 7秒。",
+    "answer": "LD X12\nOUT T1 K70"
+  },
+  {
+    "level": 2,
+    "question": "設計一個計時器 T1，設定時間為 9秒。",
+    "answer": "LD X8\nOUT T1 K90"
+  },
+  {
+    "level": 2,
+    "question": "製作一個 1Hz 閃爍電路，使用系統時鐘脈衝 (M8013) 讓 Y12 每 1 秒閃爍一次。",
+    "answer": "LD M8013\nAND X7\nOUT Y12"
+  },
+  {
+    "level": 2,
+    "question": "設計一個計時器 T9，設定時間為 5秒。",
+    "answer": "LD X10\nOUT T9 K50"
+  },
+  {
+    "level": 3,
+    "question": "設計一個計數器 C4，計數值為 5，按下 X18 進行重置 (RST)。",
+    "answer": "LD X8\nOUT C4 K5\nLD X18\nRST C4"
+  },
+  {
+    "level": 3,
+    "question": "當 X10 按下 4 次後，啟動 Y7。",
+    "answer": "LD X10\nOUT C4 K4\nLD C4\nOUT Y7"
+  },
+  {
+    "level": 3,
+    "question": "設計一個計數器 C0，計數值為 13，按下 X18 進行重置 (RST)。",
+    "answer": "LD X7\nOUT C0 K13\nLD X18\nRST C0"
+  },
+  {
+    "level": 3,
+    "question": "當 X5 按下 4 次後，啟動 Y0。",
+    "answer": "LD X5\nOUT C3 K4\nLD C3\nOUT Y0"
+  },
+  {
+    "level": 3,
+    "question": "設計一個計數器 C3，計數值為 17，按下 X15 進行重置 (RST)。",
+    "answer": "LD X3\nOUT C3 K17\nLD X15\nRST C3"
+  },
+  {
+    "level": 3,
+    "question": "當 X9 按下 6 次後，啟動 Y2。",
+    "answer": "LD X9\nOUT C2 K6\nLD C2\nOUT Y2"
+  },
+  {
+    "level": 3,
+    "question": "設計一個計數器 C5，計數值為 19，按下 X17 進行重置 (RST)。",
+    "answer": "LD X9\nOUT C5 K19\nLD X17\nRST C5"
+  },
+  {
+    "level": 3,
+    "question": "設計一個計數器 C4，計數值為 4，按下 X11 進行重置 (RST)。",
+    "answer": "LD X4\nOUT C4 K4\nLD X11\nRST C4"
+  },
+  {
+    "level": 3,
+    "question": "當 X4 按下 8 次後，啟動 Y8。",
+    "answer": "LD X4\nOUT C3 K8\nLD C3\nOUT Y8"
+  },
+  {
+    "level": 3,
+    "question": "生產線計數：感測器 X7 偵測到 14 個產品後，停機 (Y0 OFF)。",
+    "answer": "LD X7\nOUT C1 K14\nLDI C1\nOUT Y0"
+  },
+  {
+    "level": 3,
+    "question": "生產線計數：感測器 X4 偵測到 16 個產品後，停機 (Y5 OFF)。",
+    "answer": "LD X4\nOUT C4 K16\nLDI C4\nOUT Y5"
+  },
+  {
+    "level": 3,
+    "question": "設計一個計數器 C1，計數值為 19，按下 X18 進行重置 (RST)。",
+    "answer": "LD X6\nOUT C1 K19\nLD X18\nRST C1"
+  },
+  {
+    "level": 3,
+    "question": "設計一個計數器 C5，計數值為 18，按下 X14 進行重置 (RST)。",
+    "answer": "LD X0\nOUT C5 K18\nLD X14\nRST C5"
+  },
+  {
+    "level": 3,
+    "question": "生產線計數：感測器 X0 偵測到 16 個產品後，停機 (Y4 OFF)。",
+    "answer": "LD X0\nOUT C3 K16\nLDI C3\nOUT Y4"
+  },
+  {
+    "level": 3,
+    "question": "生產線計數：感測器 X4 偵測到 13 個產品後，停機 (Y0 OFF)。",
+    "answer": "LD X4\nOUT C3 K13\nLDI C3\nOUT Y0"
+  },
+  {
+    "level": 3,
+    "question": "設計一個計數器 C2，計數值為 4，按下 X19 進行重置 (RST)。",
+    "answer": "LD X8\nOUT C2 K4\nLD X19\nRST C2"
+  },
+  {
+    "level": 3,
+    "question": "當 X5 按下 14 次後，啟動 Y8。",
+    "answer": "LD X5\nOUT C0 K14\nLD C0\nOUT Y8"
+  },
+  {
+    "level": 3,
+    "question": "當 X9 按下 15 次後，啟動 Y9。",
+    "answer": "LD X9\nOUT C0 K15\nLD C0\nOUT Y9"
+  },
+  {
+    "level": 3,
+    "question": "設計一個計數器 C2，計數值為 17，按下 X11 進行重置 (RST)。",
+    "answer": "LD X9\nOUT C2 K17\nLD X11\nRST C2"
+  },
+  {
+    "level": 3,
+    "question": "當 X0 按下 19 次後，啟動 Y0。",
+    "answer": "LD X0\nOUT C1 K19\nLD C1\nOUT Y0"
+  },
+  {
+    "level": 4,
+    "question": "當 X5 ON 時，將數值 694 搬移 (MOV) 到暫存器 D3。",
+    "answer": "LD X5\nMOV K694 D3"
+  },
+  {
+    "level": 4,
+    "question": "將 D9 的數值加 1 (INC)。",
+    "answer": "LD X4\nINC D9"
+  },
+  {
+    "level": 4,
+    "question": "將 D34 的數值加 1 (INC)。",
+    "answer": "LD X1\nINC D34"
+  },
+  {
+    "level": 4,
+    "question": "將 D2 的數值加 1 (INC)。",
+    "answer": "LD X0\nINC D2"
+  },
+  {
+    "level": 4,
+    "question": "比較 D40 是否大於 K481，若是則導通 Y2。",
+    "answer": "LD X3\nCMP D40 K481 M6\nLD M6\nOUT Y2"
+  },
+  {
+    "level": 4,
+    "question": "將 D47 的數值加 1 (INC)。",
+    "answer": "LD X0\nINC D47"
+  },
+  {
+    "level": 4,
+    "question": "比較 D29 是否大於 K692，若是則導通 Y2。",
+    "answer": "LD X6\nCMP D29 K692 M17\nLD M17\nOUT Y2"
+  },
+  {
+    "level": 4,
+    "question": "將 D37 的數值加 1 (INC)。",
+    "answer": "LD X0\nINC D37"
+  },
+  {
+    "level": 4,
+    "question": "將 D28 與 D29 相加，結果存入 D30。",
+    "answer": "LD X2\nADD D28 D29 D30"
+  },
+  {
+    "level": 4,
+    "question": "當 X9 ON 時，將數值 406 搬移 (MOV) 到暫存器 D23。",
+    "answer": "LD X9\nMOV K406 D23"
+  },
+  {
+    "level": 4,
+    "question": "將 D0 與 D1 相加，結果存入 D2。",
+    "answer": "LD X4\nADD D0 D1 D2"
+  },
+  {
+    "level": 4,
+    "question": "將 D4 與 D5 相加，結果存入 D6。",
+    "answer": "LD X5\nADD D4 D5 D6"
+  },
+  {
+    "level": 4,
+    "question": "將 D17 的數值加 1 (INC)。",
+    "answer": "LD X9\nINC D17"
+  },
+  {
+    "level": 4,
+    "question": "將 D28 與 D29 相加，結果存入 D30。",
+    "answer": "LD X6\nADD D28 D29 D30"
+  },
+  {
+    "level": 4,
+    "question": "將 D50 與 D51 相加，結果存入 D52。",
+    "answer": "LD X5\nADD D50 D51 D52"
+  },
+  {
+    "level": 4,
+    "question": "比較 D35 是否大於 K247，若是則導通 Y8。",
+    "answer": "LD X8\nCMP D35 K247 M21\nLD M21\nOUT Y8"
+  },
+  {
+    "level": 4,
+    "question": "比較 D38 是否大於 K225，若是則導通 Y9。",
+    "answer": "LD X3\nCMP D38 K225 M30\nLD M30\nOUT Y9"
+  },
+  {
+    "level": 4,
+    "question": "將 D16 的數值加 1 (INC)。",
+    "answer": "LD X8\nINC D16"
+  },
+  {
+    "level": 4,
+    "question": "當 X6 ON 時，將數值 944 搬移 (MOV) 到暫存器 D9。",
+    "answer": "LD X6\nMOV K944 D9"
+  },
+  {
+    "level": 4,
+    "question": "將 D43 的數值加 1 (INC)。",
+    "answer": "LD X5\nINC D43"
+  },
+  {
+    "level": 5,
+    "question": "設計順序控制 (循環)：按下 X0 啟動，Y1 亮 3秒，接著 Y3 亮 4秒，循環執行。",
+    "answer": "LD X0\nSET S0\nSTL S0\nOUT Y1\nOUT T0 K30\nLD T0\nSET S20\nSTL S20\nOUT Y3\nOUT T1 K40\nLD T1\nSET S0\nRET\nEND"
+  },
+  {
+    "level": 5,
+    "question": "設計順序控制 (循環)：按下 X0 啟動，Y0 亮 4秒，接著 Y5 亮 5秒，循環執行。",
+    "answer": "LD X0\nSET S0\nSTL S0\nOUT Y0\nOUT T0 K40\nLD T0\nSET S20\nSTL S20\nOUT Y5\nOUT T1 K50\nLD T1\nSET S0\nRET\nEND"
+  },
+  {
+    "level": 5,
+    "question": "紅綠燈控制：綠燈(Y1)亮3秒 -> 黃燈(Y3)亮3秒 -> 紅燈(Y6)亮5秒，循環執行。",
+    "answer": "LD M8002\nSET S0\nSTL S0\nOUT Y1\nOUT T0 K30\nLD T0\nSET S21\nSTL S21\nOUT Y3\nOUT T1 K30\nLD T1\nSET S22\nSTL S22\nOUT Y6\nOUT T2 K50\nLD T2\nSET S0\nRET\nEND"
+  },
+  {
+    "level": 5,
+    "question": "紅綠燈控制：綠燈(Y2)亮2秒 -> 黃燈(Y3)亮4秒 -> 紅燈(Y8)亮3秒，循環執行。",
+    "answer": "LD M8002\nSET S0\nSTL S0\nOUT Y2\nOUT T0 K20\nLD T0\nSET S21\nSTL S21\nOUT Y3\nOUT T1 K40\nLD T1\nSET S22\nSTL S22\nOUT Y8\nOUT T2 K30\nLD T2\nSET S0\nRET\nEND"
+  },
+  {
+    "level": 5,
+    "question": "紅綠燈控制：綠燈(Y1)亮4秒 -> 黃燈(Y5)亮3秒 -> 紅燈(Y7)亮3秒，循環執行。",
+    "answer": "LD M8002\nSET S0\nSTL S0\nOUT Y1\nOUT T0 K40\nLD T0\nSET S21\nSTL S21\nOUT Y5\nOUT T1 K30\nLD T1\nSET S22\nSTL S22\nOUT Y7\nOUT T2 K30\nLD T2\nSET S0\nRET\nEND"
+  },
+  {
+    "level": 5,
+    "question": "紅綠燈控制：綠燈(Y1)亮5秒 -> 黃燈(Y5)亮5秒 -> 紅燈(Y7)亮3秒，循環執行。",
+    "answer": "LD M8002\nSET S0\nSTL S0\nOUT Y1\nOUT T0 K50\nLD T0\nSET S21\nSTL S21\nOUT Y5\nOUT T1 K50\nLD T1\nSET S22\nSTL S22\nOUT Y7\nOUT T2 K30\nLD T2\nSET S0\nRET\nEND"
+  },
+  {
+    "level": 5,
+    "question": "紅綠燈控制：綠燈(Y0)亮5秒 -> 黃燈(Y3)亮5秒 -> 紅燈(Y6)亮4秒，循環執行。",
+    "answer": "LD M8002\nSET S0\nSTL S0\nOUT Y0\nOUT T0 K50\nLD T0\nSET S21\nSTL S21\nOUT Y3\nOUT T1 K50\nLD T1\nSET S22\nSTL S22\nOUT Y6\nOUT T2 K40\nLD T2\nSET S0\nRET\nEND"
+  },
+  {
+    "level": 5,
+    "question": "設計順序控制 (循環)：按下 X1 啟動，Y2 亮 5秒，接著 Y5 亮 3秒，循環執行。",
+    "answer": "LD X1\nSET S0\nSTL S0\nOUT Y2\nOUT T0 K50\nLD T0\nSET S20\nSTL S20\nOUT Y5\nOUT T1 K30\nLD T1\nSET S0\nRET\nEND"
+  },
+  {
+    "level": 5,
+    "question": "設計順序控制 (循環)：按下 X5 啟動，Y0 亮 2秒，接著 Y3 亮 3秒，循環執行。",
+    "answer": "LD X5\nSET S0\nSTL S0\nOUT Y0\nOUT T0 K20\nLD T0\nSET S20\nSTL S20\nOUT Y3\nOUT T1 K30\nLD T1\nSET S0\nRET\nEND"
+  },
+  {
+    "level": 5,
+    "question": "設計順序控制 (循環)：按下 X2 啟動，Y1 亮 2秒，接著 Y3 亮 5秒，循環執行。",
+    "answer": "LD X2\nSET S0\nSTL S0\nOUT Y1\nOUT T0 K20\nLD T0\nSET S20\nSTL S20\nOUT Y3\nOUT T1 K50\nLD T1\nSET S0\nRET\nEND"
+  },
+  {
+    "level": 5,
+    "question": "紅綠燈控制：綠燈(Y0)亮4秒 -> 黃燈(Y5)亮2秒 -> 紅燈(Y7)亮4秒，循環執行。",
+    "answer": "LD M8002\nSET S0\nSTL S0\nOUT Y0\nOUT T0 K40\nLD T0\nSET S21\nSTL S21\nOUT Y5\nOUT T1 K20\nLD T1\nSET S22\nSTL S22\nOUT Y7\nOUT T2 K40\nLD T2\nSET S0\nRET\nEND"
+  },
+  {
+    "level": 5,
+    "question": "紅綠燈控制：綠燈(Y2)亮2秒 -> 黃燈(Y5)亮2秒 -> 紅燈(Y6)亮2秒，循環執行。",
+    "answer": "LD M8002\nSET S0\nSTL S0\nOUT Y2\nOUT T0 K20\nLD T0\nSET S21\nSTL S21\nOUT Y5\nOUT T1 K20\nLD T1\nSET S22\nSTL S22\nOUT Y6\nOUT T2 K20\nLD T2\nSET S0\nRET\nEND"
+  },
+  {
+    "level": 5,
+    "question": "紅綠燈控制：綠燈(Y2)亮4秒 -> 黃燈(Y4)亮2秒 -> 紅燈(Y8)亮4秒，循環執行。",
+    "answer": "LD M8002\nSET S0\nSTL S0\nOUT Y2\nOUT T0 K40\nLD T0\nSET S21\nSTL S21\nOUT Y4\nOUT T1 K20\nLD T1\nSET S22\nSTL S22\nOUT Y8\nOUT T2 K40\nLD T2\nSET S0\nRET\nEND"
+  },
+  {
+    "level": 5,
+    "question": "設計順序控制 (循環)：按下 X1 啟動，Y0 亮 5秒，接著 Y3 亮 2秒，循環執行。",
+    "answer": "LD X1\nSET S0\nSTL S0\nOUT Y0\nOUT T0 K50\nLD T0\nSET S20\nSTL S20\nOUT Y3\nOUT T1 K20\nLD T1\nSET S0\nRET\nEND"
+  },
+  {
+    "level": 5,
+    "question": "設計順序控制 (循環)：按下 X3 啟動，Y1 亮 3秒，接著 Y4 亮 2秒，循環執行。",
+    "answer": "LD X3\nSET S0\nSTL S0\nOUT Y1\nOUT T0 K30\nLD T0\nSET S20\nSTL S20\nOUT Y4\nOUT T1 K20\nLD T1\nSET S0\nRET\nEND"
+  },
+  {
+    "level": 5,
+    "question": "設計順序控制 (循環)：按下 X3 啟動，Y1 亮 5秒，接著 Y3 亮 3秒，循環執行。",
+    "answer": "LD X3\nSET S0\nSTL S0\nOUT Y1\nOUT T0 K50\nLD T0\nSET S20\nSTL S20\nOUT Y3\nOUT T1 K30\nLD T1\nSET S0\nRET\nEND"
+  },
+  {
+    "level": 5,
+    "question": "紅綠燈控制：綠燈(Y1)亮2秒 -> 黃燈(Y3)亮3秒 -> 紅燈(Y8)亮4秒，循環執行。",
+    "answer": "LD M8002\nSET S0\nSTL S0\nOUT Y1\nOUT T0 K20\nLD T0\nSET S21\nSTL S21\nOUT Y3\nOUT T1 K30\nLD T1\nSET S22\nSTL S22\nOUT Y8\nOUT T2 K40\nLD T2\nSET S0\nRET\nEND"
+  },
+  {
+    "level": 5,
+    "question": "設計順序控制 (循環)：按下 X3 啟動，Y2 亮 2秒，接著 Y3 亮 2秒，循環執行。",
+    "answer": "LD X3\nSET S0\nSTL S0\nOUT Y2\nOUT T0 K20\nLD T0\nSET S20\nSTL S20\nOUT Y3\nOUT T1 K20\nLD T1\nSET S0\nRET\nEND"
+  },
+  {
+    "level": 5,
+    "question": "紅綠燈控制：綠燈(Y0)亮5秒 -> 黃燈(Y5)亮3秒 -> 紅燈(Y7)亮5秒，循環執行。",
+    "answer": "LD M8002\nSET S0\nSTL S0\nOUT Y0\nOUT T0 K50\nLD T0\nSET S21\nSTL S21\nOUT Y5\nOUT T1 K30\nLD T1\nSET S22\nSTL S22\nOUT Y7\nOUT T2 K50\nLD T2\nSET S0\nRET\nEND"
+  },
+  {
+    "level": 5,
+    "question": "紅綠燈控制：綠燈(Y1)亮2秒 -> 黃燈(Y3)亮3秒 -> 紅燈(Y6)亮5秒，循環執行。",
+    "answer": "LD M8002\nSET S0\nSTL S0\nOUT Y1\nOUT T0 K20\nLD T0\nSET S21\nSTL S21\nOUT Y3\nOUT T1 K30\nLD T1\nSET S22\nSTL S22\nOUT Y6\nOUT T2 K50\nLD T2\nSET S0\nRET\nEND"
+  }
+]
